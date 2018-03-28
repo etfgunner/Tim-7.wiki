@@ -52,8 +52,10 @@
 
   <_Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable._> 
 
-* **Notes:**
+* **Primjer poziva:**
 
   <_ 
+
 http://185.91.158.46:8080/client/all 
+
 _> 
