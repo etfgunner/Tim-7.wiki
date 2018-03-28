@@ -54,8 +54,4 @@
 
 * **Primjer poziva:**
 
-  <_ 
-
 http://185.91.158.46:8080/client/all 
-
-_> 
