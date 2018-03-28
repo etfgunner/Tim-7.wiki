@@ -9,4 +9,4 @@ Account microservise sastoji se od četri RESTI URI:
 [VehicleDisposeOf](https://github.com/etfgunner/Tim-7/wiki/VehicleDisposeOf-(REST))
 
 
-svaki od navedenih URI je opisan u Wiki Dokumentaciji. 
+svaki od navedenih opisan je ponaosob. 
