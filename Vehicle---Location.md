@@ -80,7 +80,7 @@ _example:_
     "path": "/rest/location/get/7"
 }
 ### Picture
-http://prntscr.com/j0nr19
+http://prntscr.com/j0nr19 ;
 http://prntscr.com/j0oo51
 ***
 
@@ -119,9 +119,9 @@ _example:_
     "path": "/rest/location/insert"
 }
 ### Picture
-http://prntscr.com/j0oqn9
-http://prntscr.com/j0oqs0
-http://prntscr.com/j0oqac
+http://prntscr.com/j0oqn9 ;
+http://prntscr.com/j0oqs0 ;
+http://prntscr.com/j0oqac ;
 http://prntscr.com/j0oqe9
 ***
 
@@ -162,8 +162,8 @@ _example:_
     "path": "/rest/location/update/1"
 }
 ### Picture
-http://prntscr.com/j0oro2
-http://prntscr.com/j0orsd
-http://prntscr.com/j0orz8
+http://prntscr.com/j0oro2 ;
+http://prntscr.com/j0orsd ;
+http://prntscr.com/j0orz8 ;
 http://prntscr.com/j0os3e
 ***
