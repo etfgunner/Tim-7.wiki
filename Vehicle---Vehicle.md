@@ -242,7 +242,7 @@ example: id=1
 "available":[boolean],}
 _example:_
  {
-        "id": 1,
+        "id": 5,
         "brand": "Renault",
         "name": "Megane",
         "type": "Limuzina",
@@ -275,45 +275,56 @@ _example:_
 }
 ### Picture
 http://prntscr.com/j0pcdt
-http://prntscr.com/j0orsd ;
-http://prntscr.com/j0orz8 ;
-http://prntscr.com/j0os3e
 ***
 
 ## 5
 ***
 ### Title
-Delete location by ID
+Delete vehicle by ID
 ### URL
-http://localhost:8181/rest/location/delete/{id}
+http://localhost:8181/rest/location/vehicle/{id}
 ### Method
 GET | POST | **DELETE **| PUT
 ### URL Params
 **Required:** 
 id=[integer] 
-example: id=1
+example: id=5
 **Optional**
 ### Data Params
 {"id": [integer] ,
+"brand":[string],
 "name":[string],
-"address":[string]}
+"type":[string],
+"producedYear":[integer],
+"transmission":[string],
+"color":[string],
+"locationID":[integer],
+"available":[boolean],}
 _example:_
-{"id":1,
-"name":"Ilidža",
-"address":"dfddgdsa"}
+ {
+        "id": 5,
+        "brand": "Renault",
+        "name": "Megane",
+        "type": "Limuzina",
+        "producedYear": 2005,
+        "transmission": "Automatic",
+        "color": "Black",
+        "locationID": 1,
+        "available": true
+    }
 ### Success Response
 **Code:** 200 OK 
 **Content:**  {
     }
 **Code:** 500 Internal Server Error 
 **Content:**  {
-    "timestamp": "2018-04-04T10:52:13.333+0000",
-    "status": 500,
-    "error": "Internal Server Error",
-    "message": "Location with given ID not found!",
-    "path": "/rest/location/delete/5"
+    "timestamp": "2018-04-04T11:35:12.499+0000",
+    "status": 405,
+    "error": "Method Not Allowed",
+    "message": "Request method 'GET' not supported",
+    "path": "/rest/vehicle/delete/1"
     }
 ### Picture
-https://prnt.sc/j0ovwr
-http://prntscr.com/j0ov78
+http://prntscr.com/j0pgzd ;
+http://prntscr.com/j0phhc
 ***
