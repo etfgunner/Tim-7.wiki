@@ -15,9 +15,33 @@ Every model has implemented controllers with basic methods:
 # Rentals:
 ### Controllers functionalities can be accesed using the `htpp://hostname/rest/rentals`
 
+* /all returns all rentals
+* /get{id} returns rental with given id
+* /update/{id} updates rental with given id and body
+* /delete({id} deletes rentalwith given id
+* /insert inserts new rental with given body
+* /before/{date} returns all rentals rented before given date
+* /after/{date} returns all rentals rented after given date
+***
+
+# Receipts:
+### Controllers functionalities can be accesed using the `htpp://hostname/rest/receipts`
+
 * /all returns all receipts
 * /get{id} returns receipt with given id
 * /update/{id} updates receipt with given id and body
 * /delete({id} deletes receipt with given id
 * /insert inserts new receipt with given body
 * /price/{price} returns all receipts with price less than {price}
+
+***
+
+# Returns:
+### Controllers functionalities can be accesed using the `htpp://hostname/rest/returns`
+
+* /all returns all returns
+* /get{id} returns return with given id
+* /update/{id} updates return with given id and body
+* /delete({id} deletes return with given id
+* /insert inserts new return with given body
+* /after/{date} returns all returns rented after given date
