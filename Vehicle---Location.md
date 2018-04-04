@@ -167,3 +167,41 @@ http://prntscr.com/j0orsd ;
 http://prntscr.com/j0orz8 ;
 http://prntscr.com/j0os3e
 ***
+
+## 5
+***
+### Title
+Delete location by ID
+### URL
+http://localhost:8181/rest/location/delete/{id}
+### Method
+GET | POST | **DELETE **| PUT
+### URL Params
+**Required:** 
+id=[integer] 
+example: id=1
+**Optional**
+### Data Params
+{"id": [integer] ,
+"name":[string],
+"address":[string]}
+_example:_
+{"id":1,
+"name":"Ilidža",
+"address":"dfddgdsa"}
+### Success Response
+**Code:** 200 OK 
+**Content:**  {
+    }
+**Code:** 500 Internal Server Error 
+**Content:**  {
+    "timestamp": "2018-04-04T10:52:13.333+0000",
+    "status": 500,
+    "error": "Internal Server Error",
+    "message": "Location with given ID not found!",
+    "path": "/rest/location/delete/5"
+    }
+### Picture
+https://prnt.sc/j0ovwr
+http://prntscr.com/j0ov78
+***
