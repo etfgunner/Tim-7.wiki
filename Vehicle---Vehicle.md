@@ -124,7 +124,7 @@ http://prntscr.com/j0ozhb
 ## 3
 ***
 ### Title
-Insert location
+Insert vehicle
 ### URL
 http://localhost:8181/rest/vehicle/insert
 ### Method
@@ -134,40 +134,95 @@ GET | **POST** | DELETE | PUT
 **Optional**
 ### Data Params
 {"id": [integer] ,
+"brand":[string],
 "name":[string],
-"address":[string]}
+"type":[string],
+"producedYear":[integer],
+"transmission":[string],
+"color":[string],
+"locationID":[integer],
+"available":[boolean],}
 _example:_
-{"id":1,
-"name":"Ilidža",
-"address":"dfddgdsa"}
+ {
+        "id": 1,
+        "brand": "Renault",
+        "name": "Megane",
+        "type": "Limuzina",
+        "producedYear": 2005,
+        "transmission": "Manual",
+        "color": "Black",
+        "locationID": 1,
+        "available": true
+    }
 ### Success Response
 **Code:** 200 OK 
-**Content:**  {
+**Content:** {
+ {
         "id": 1,
-        "name": "Ilidža",
-        "address": "dfddgdsa"
+        "brand": "Renault",
+        "name": "Megane",
+        "type": "Limuzina",
+        "producedYear": 2005,
+        "transmission": "Manual",
+        "color": "Black",
+        "locationID": 
+              {
+                 "id": 1,
+                 "name": "Ilidža",
+                 "address": "dfddgdsa"
+              }
+        "available": true
     }
+} 
 **Code:** 400 Bad Request 
 **Content:** {
-    "timestamp": "2018-04-04T10:40:29.699+0000",
+    {
+    "timestamp": "2018-04-04T11:10:07.084+0000",
     "status": 400,
     "error": "Bad Request",
-    "message": "JSON parse error: Unrecognized token 'asf': was expecting ('true', 'false' or 'null'); nested exception is com.fasterxml.jackson.core.JsonParseException: Unrecognized token 'asf': was expecting ('true', 'false' or 'null')\n at [Source: (PushbackInputStream); line: 2, column: 15]",
-    "path": "/rest/location/insert"
+    "errors": [
+        {
+            "codes": [
+                "NotNull.vehicle.locationID",
+                "NotNull.locationID",
+                "NotNull.com.example.vehicle.model.Location",
+                "NotNull"
+            ],
+            "arguments": [
+                {
+                    "codes": [
+                        "vehicle.locationID",
+                        "locationID"
+                    ],
+                    "arguments": null,
+                    "defaultMessage": "locationID",
+                    "code": "locationID"
+                }
+            ],
+            "defaultMessage": "The id must not be null!",
+            "objectName": "vehicle",
+            "field": "locationID",
+            "rejectedValue": null,
+            "bindingFailure": false,
+            "code": "NotNull"
+        }
+    ],
+    "message": "Validation failed for object='vehicle'. Error count: 1",
+    "path": "/rest/vehicle/insert"
+}
 }
 ### Picture
-http://prntscr.com/j0oqn9 ;
-http://prntscr.com/j0oqs0 ;
-http://prntscr.com/j0oqac ;
-http://prntscr.com/j0oqe9
+http://prntscr.com/j0p7a0
+http://prntscr.com/j0p4m5 ;
+http://prntscr.com/j0p4uw
 ***
 
 ## 4
 ***
 ### Title
-Update location by ID
+Update vehicle by ID
 ### URL
-http://localhost:8181/rest/location/update/{id}
+http://localhost:8181/rest/vehicle/update/{id}
 ### Method
 GET | POST | DELETE | **PUT**
 ### URL Params
@@ -177,29 +232,49 @@ example: id=1
 **Optional**
 ### Data Params
 {"id": [integer] ,
+"brand":[string],
 "name":[string],
-"address":[string]}
+"type":[string],
+"producedYear":[integer],
+"transmission":[string],
+"color":[string],
+"locationID":[integer],
+"available":[boolean],}
 _example:_
-{"id":1,
-"name":"Ilidža",
-"address":"dfddgdsa"}
+ {
+        "id": 1,
+        "brand": "Renault",
+        "name": "Megane",
+        "type": "Limuzina",
+        "producedYear": 2005,
+        "transmission": "Automatic",
+        "color": "Black",
+        "locationID": 1,
+        "available": true
+    }
 ### Success Response
 **Code:** 200 OK 
 **Content:**  {
         "id": 1,
-        "name": "Ilidža",
-        "address": "dfddgdsa"
+        "brand": "Renault",
+        "name": "Megane",
+        "type": "Limuzina",
+        "producedYear": 2005,
+        "transmission": "Automatic",
+        "color": "Black",
+        "locationID": 1,
+        "available": true
     }
-**Code:** 400 Bad Request 
+**Code:** 404 Not Found
 **Content:** {
-    "timestamp": "2018-04-04T10:45:56.674+0000",
-    "status": 400,
-    "error": "Bad Request",
-    "message": "JSON parse error: Unrecognized token 'ajla': was expecting ('true', 'false' or 'null'); nested exception is com.fasterxml.jackson.core.JsonParseException: Unrecognized token 'ajla': was expecting ('true', 'false' or 'null')\n at [Source: (PushbackInputStream); line: 2, column: 16]",
-    "path": "/rest/location/update/1"
+     "timestamp": "2018-04-04T11:25:14.234+0000",
+    "status": 404,
+    "error": "Not Found",
+    "message": "No message available",
+    "path": "/rest/vehicle/update/1"
 }
 ### Picture
-http://prntscr.com/j0oro2 ;
+http://prntscr.com/j0pcdt
 http://prntscr.com/j0orsd ;
 http://prntscr.com/j0orz8 ;
 http://prntscr.com/j0os3e
