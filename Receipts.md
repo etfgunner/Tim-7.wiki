@@ -48,7 +48,7 @@
       }
     });
   ```
-**Show Receipts**
+**Show Receipt**
 ----
   Returns json data of Receipt with given id.
 
@@ -93,6 +93,63 @@
       url: "/receipts/get/3",
       dataType: "json",
       type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+**Insert Receipt**
+----
+  Inserts receipt with given body(json).
+
+* **URL**
+
+  /receipts/insert
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ NONE
+
+* **Data Params**
+
+  {
+        "rental": 2,
+        "transactionNumber": 33,
+        "price": 4.44,
+        "discount": 0,
+        "dateCreated": "2018-02-24T10:10:46.000+0000"
+    }
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{
+        "id": 3,
+        "rental": null,
+        "transactionNumber": 33,
+        "price": 4.44,
+        "discount": 0,
+        "dateCreated": "2018-02-24T10:10:46.000+0000"
+    }`
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/receipts/insert",
+      dataType: "json",
+      type : "POST",
+      data: data,
       success : function(r) {
         console.log(r);
       }
