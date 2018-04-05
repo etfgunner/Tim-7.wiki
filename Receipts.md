@@ -259,7 +259,7 @@
     });
   ```
 
-**Show Receipts**
+**Show Receipts with price less than**
 ----
   Returns json data of Receipts with price less than.
 
