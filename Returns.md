@@ -46,7 +46,12 @@
       }
     });
   ```
-**Show Return**
+
+**Insert Return**
+----
+  Inserts return with given body(json).
+
+* **URL****Show Return**
 ----
   Returns json data of Receipt with given id.
 
@@ -95,11 +100,6 @@
     });
   ```
 
-**Insert Return**
-----
-  Inserts return with given body(json).
-
-* **URL**
 
   /returns/insert
 
@@ -241,6 +241,56 @@
       url: "/returns/delete/10",
       dataType: "json",
       type : "DELETE",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+**Show Returns after given date**
+----
+  Returns json data of Returns after given date.
+
+* **URL**
+
+  /returns/after/:date
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `date=[date]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{
+        "id": 10,
+        "rental": null,
+        "dateReturn": "2018-04-10T22:00:00.000+0000",
+        "reason": "Test"
+    }`
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/receipts/after/10-10-2017",
+      dataType: "json",
+      type : "GET",
       success : function(r) {
         console.log(r);
       }
