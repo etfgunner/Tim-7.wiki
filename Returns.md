@@ -47,17 +47,13 @@
     });
   ```
 
-**Insert Return**
+**Show Return**
 ----
-  Inserts return with given body(json).
-
-* **URL****Show Return**
-----
-  Returns json data of Receipt with given id.
+  Returns json data of Return with given id.
 
 * **URL**
 
-  /returns/get/:id
+  /rentals/get/:id
 
 * **Method:**
 
@@ -91,7 +87,7 @@
 
   ```javascript
     $.ajax({
-      url: "/receipts/get/10",
+      url: "/returns/get/1",
       dataType: "json",
       type : "GET",
       success : function(r) {
@@ -100,8 +96,13 @@
     });
   ```
 
+**Insert Return**
+----
+  Inserts return with given body(json).
 
-  /returns/insert
+* **URL**
+
+  /return/insert
 
 * **Method:**
 
