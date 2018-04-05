@@ -1,10 +1,10 @@
-**Show User**
+**Show Receipts**
 ----
-  Returns json data about a single user.
+  Returns json data about all receipts.
 
 * **URL**
 
-  /users/:id
+  /receipts/all
 
 * **Method:**
 
@@ -14,7 +14,7 @@
 
    **Required:**
  
-   `id=[integer]`
+   None
 
 * **Data Params**
 
@@ -28,18 +28,12 @@
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
-
-  OR
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
 
 * **Sample Call:**
 
   ```javascript
     $.ajax({
-      url: "/users/1",
+      url: "/receipts/all",
       dataType: "json",
       type : "GET",
       success : function(r) {
